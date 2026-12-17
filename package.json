@@ -1,0 +1,27 @@
+{
+  "name": "hazardpulse-x402",
+  "version": "1.0.0",
+  "description": "Zero-API-key USGS earthquake feed, NASA EONET natural disasters, NOAA severe weather alerts, and geo-radius supply-chain risk scoring for AI agents via Base USDC x402 & MCP.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "hazardpulse-x402": "bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "usgs-earthquakes",
+    "nasa-eonet",
+    "noaa-alerts",
+    "natural-disasters",
+    "supply-chain-risk",
+    "geospatial",
+    "ai-agent",
+    "mcp",
+    "x402",
+    "usdc"
+  ],
+  "license": "MIT"
+}

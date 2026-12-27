@@ -1,5 +1,7 @@
 # HazardPulse x402 · 实时地震与自然灾害风险雷达
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-hazardpulse-x402-8c0046ad/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-hazardpulse-x402-8c0046ad)
+
 Zero-API-key **USGS Earthquake Catalog**, **NASA EONET Natural Disasters**, **NOAA/NWS Severe Weather Alerts**, and **Geo-Radius Supply-Chain Risk Scoring** for AI agents via Base USDC **x402** and **Remote/stdio MCP**.
 
 - **Live:** [hazard.psyverse.fun](https://hazard.psyverse.fun)
